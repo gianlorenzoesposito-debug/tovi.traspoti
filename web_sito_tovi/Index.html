@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<!-- Dichiara che questo documento è HTML5 -->
+<html lang="it">
+<!-- Lingua impostata su italiano -->
+
+<head>
+  <meta charset="UTF-8">
+  <!-- Imposta la codifica dei caratteri su UTF-8 (supporta lettere accentate, simboli ecc.) -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Rende il sito responsive (adattabile su mobile, tablet, ecc.) -->
+
+  <title>ToVi affidamilità in movimento</title>
+  <!-- Titolo che appare nella scheda del browser -->
+
+<link rel="icon" href="favicon.png" type="/Users/gianlorenzoesposito/Desktop/web_sito_tovi/img/favicon.png">
+
+
+  <link rel="stylesheet" href="stile.css">
+  <!-- Collega il file CSS esterno per lo stile -->
+
+  <!-- Font Awesome per le icone -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  
+</head>
+
+<body>
+  <!-- Corpo visibile della pagina -->
+
+  <header>
+    <!-- Intestazione della pagina: contiene logo, menu e hamburger -->
+
+    <div class="logo">
+      <!-- Logo del sito -->
+      <img src="/Users/gianlorenzoesposito/Desktop/web_sito_tovi/img/Logo-BIANCO.png" alt="Logo" height="50">
+      <!-- Percorso del file immagine (puoi cambiarlo con il tuo logo) -->
+    </div>
+
+    <!-- Bottone hamburger visibile solo su dispositivi piccoli (es. smartphone) -->
+    <!-- L'icona è rappresentata dal simbolo ☰ (codice Unicode &#9776;) -->
+    <button class="menu-toggle" aria-label="Apri menu">&#9776;</button>
+
+    <nav class="menu">
+      <!-- Menu di navigazione principale -->
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#Storia">Azienda</a></li>
+        <li><a href="#servizi">Servizi</a></li>
+        <li><a href="#contatti">Contatti</a></li>
+        <!-- Puoi cambiare i link con sezioni reali della tua pagina -->
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Collegamento al file JavaScript -->
+  <script src="script.js"></script>
+  <!-- Questo script gestisce il comportamento del menu hamburger -->
+
+  <!-- BANNER SCORREVOLE (SLIDER) -->
+  <div class="slider">
+  <img src="/Users/gianlorenzoesposito/Desktop/web_sito_tovi/img/box1.jpg" alt="Slide 1" class="slide active">
+  <img src="/Users/gianlorenzoesposito/Desktop/web_sito_tovi/img/box2.jpg" alt="Slide 2" class="slide">
+  <img src="/Users/gianlorenzoesposito/Desktop/web_sito_tovi/img/box3.jpeg" alt="Slide 3" class="slide">
+</div>
+
+<main>
+   
+    <section id="storia" class="storia-container">
+  <!-- Sezione dedicata alla storia dell'azienda -->
+
+  <h2>La Nostra Storia</h2>
+  <!-- Titolo della sezione -->
+    <section id="Storia"></section>
+
+  <p>
+    <strong>ToVi Trasporti</strong> nasce nel <strong>2024</strong> dall’iniziativa e dalla determinazione di <strong>due fratelli</strong>,
+    uniti dalla passione per il mondo dei trasporti e dalla volontà di costruire un’impresa solida e affidabile nel settore della logistica carburanti.
+  </p>
+  <!-- Primo paragrafo: introduzione -->
+
+  <p>
+    Con alle spalle anni di esperienza nel campo della movimentazione su gomma e una profonda conoscenza del territorio, 
+    i fondatori hanno dato vita a un’azienda specializzata nel <strong>trasporto su ruota di gasolio</strong>, con l’obiettivo di offrire un servizio efficiente, sicuro e orientato alle reali esigenze dei clienti.
+  </p>
+  <!-- Secondo paragrafo: esperienza e specializzazione -->
+
+  <p>
+    Fin dall’inizio, ToVi ha puntato su valori come la <strong>serietà</strong>, la <strong>precisione</strong> e il <strong>rispetto delle normative ambientali e di sicurezza</strong>,
+    costruendo rapporti di fiducia con fornitori, partner e clienti.
+  </p>
+  <!-- Terzo paragrafo: valori aziendali -->
+
+  <p>
+    Oggi, anche se giovane, <strong>ToVi Trasporti</strong> si distingue per la sua affidabilità, per una flotta in crescita costante e per l'impegno quotidiano dei suoi fondatori,
+    che continuano a guidare l’azienda con lo stesso spirito con cui tutto è cominciato: <em>quello di un’impresa familiare che mette al centro il lavoro ben fatto</em>.
+  </p>
+  <!-- Quarto paragrafo: posizione attuale e spirito aziendale -->
+   </section>
+ 
+  <!-- Contenuto principale della pagina -->
+  <section id="servizi">
+    <h1 class="titolo_centrale">Dalla partenza alla destinazione, TOVI c’è.</h1>
+    <h2 class="sotto_titolo">Soluzioni di trasporto create su misura per te.</h2>
+ </section>
+
+   <!-- Sezione con 3 contatori numerici -->
+   <section class="counter-section">
+    <!-- Box 1 -->
+  <div class="counter-box">
+    <div class="counter" data-target="100">0</div> <!-- Numero animato -->
+    <p>Viaggi effettuati</p>
+ </div>
+
+  <!-- Box 2 -->
+  <div class="counter-box">
+    <div class="counter" data-target="20">0</div> <!-- Numero animato -->
+    <p>Camion in flotta</p>
+  </div>
+
+  <!-- Box 3 -->
+  <div class="counter-box">
+    <div class="counter" data-target="50">0</div> <!-- Numero animato -->
+    <p>Autisti professionisti</p>
+  </div>
+</section>
+
+  </main>
+<!-- SEZIONE BANNER REGIONI SERVITE -->
+<section class="regioni-banner">
+  
+  <!-- Contenitore della mappa (lato sinistro del banner) -->
+  <div class="map-container">
+    <!-- Immagine SVG della mappa stilizzata. Sostituisci il percorso con il tuo file -->
+    <img src="mappa-regioni.svg" alt="Mappa Campania, Puglia e Calabria" />
+  </div>
+
+  <!-- Contenitore del testo (lato destro del banner) -->
+  <div class="testo-regioni">
+    <!-- Titolo principale della sezione -->
+    <h2>Le regioni servite da ToVi Trasporti</h2>
+    
+    <!-- Testo descrittivo -->
+    <p>
+      Operiamo principalmente in <strong>Campania</strong>, <strong>Puglia</strong> e <strong>Calabria</strong>,
+      garantendo consegne rapide e sicure con la nostra flotta certificata.
+    </p>
+  </div>
+
+</section>
+
+<!-- ===============================
+     SEZIONE CONTATTI + MAPPA
+     Layout: Form a sinistra, Mappa a destra
+================================= -->
+<section class="contatti-mappa">
+
+  <!-- FORM CONTATTI (colonna sinistra) -->
+  <div class="box-form">
+    <section id="contatti"></section>
+    <h2>Contattaci</h2>
+    
+    <form action="#" method="post" class="form-contatti">
+      <!-- Campo: Nome azienda -->
+      <label for="azienda">Azienda</label>
+      <input type="text" id="azienda" name="azienda" required>
+
+       <!-- Campo: Partiva iva -->
+      <label for="piva">Partita IVA</label>
+      <input type="text" id="piva" name="piva" required>
+
+      <!-- Campo: Messaggio -->
+      <label for="messaggio">Messaggio</label>
+      <textarea id="messaggio" name="messaggio" rows="6" required></textarea>
+
+      <!-- Bottone invia -->
+      <button type="submit">Invia</button>
+    </form>
+  </div>
+
+  <!-- MAPPA GOOGLE (colonna destra) -->
+  <div class="box-mappa">
+    <!-- Titolo visibile solo su mobile -->
+    <h2 class="titolo-mappa-mobile">Dove ci troviamo</h2>
+    
+    <!-- Incorpora Google Maps -->
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m23!1m12!1m3!1d96523.45638103501!2d14.275617055863387!3d40.8859609784329!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m8!3e6!4m0!4m5!1s0x133ba8c259c15087%3A0x9abc599bf54573da!2sVia%20Tamburriello%2C%2036%2C%2080040%20Volla%20NA!3m2!1d40.8859892!2d14.3580062!5e0!3m2!1sit!2sit!4v1759312795979!5m2!1sit!2sit"      width="100%" 
+      height="100%" 
+      style="border:0;" 
+      allowfullscreen="" 
+      loading="lazy" 
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+
+</section>
+  
+ <!-- FOOTER COMPLETO -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Contatti -->
+    <div class="footer-section">
+      <h3>Contatti</h3>
+      <p><i class="fas fa-phone-alt"></i> <a href="tel:+390123456789">+39 012 345 6789</a></p>
+      <p><i class="fas fa-envelope"></i> <a href="mailto:info@tovi.it">info@tovi.it</a></p>
+      <p><i class="fas fa-map-marker-alt"></i> Via Roma 123, 00100 Roma (RM)</p>
+    </div>
+
+    <!-- Social -->
+    <div class="footer-section">
+      <h3>Seguici</h3>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/tovi" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/tovi" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/company/tovi" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Copyright -->
+  <div class="footer-bottom">
+    &copy; 2025 ToVi Trasporti – Tutti i diritti riservati
+  </div>
+</footer>
+
+
+</body>
+</html>
+
